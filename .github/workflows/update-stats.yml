@@ -19,17 +19,27 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      - name: List script files
+        run: ls -la .github/scripts
+
       - name: Generate stats image
         run: python .github/scripts/update_stats.py
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Generate project cards
+        if: always()
         run: python .github/scripts/projects.py
+
       - name: Generate language violin plot
+        if: always()
         run: python .github/scripts/languages.py
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Commit changes
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
