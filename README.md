@@ -17,6 +17,7 @@ Outside of code, I play piano and harp (hand a diploma performance level), serve
 - ⚡ Fun fact: *I play piano, and I code better with music on.*
 
 <img src="assets/heading-tools.svg" alt="Tools & Technologies" />
+
 #### Languages
 <img src="https://skillicons.dev/icons?i=py,java,cpp,php,js,html,kotlin,mysql&perline=8" alt="Languages" />
 
