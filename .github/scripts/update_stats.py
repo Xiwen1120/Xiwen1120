@@ -1,4 +1,4 @@
-import json, os, urllib.request
+import json, os, html, urllib.request
 
 USER = "Xiwen1120"
 TOKEN = os.environ["GH_TOKEN"]
@@ -111,3 +111,43 @@ svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewB
 os.makedirs("assets", exist_ok=True)
 with open("assets/stats.svg", "w", encoding="utf-8") as f:
     f.write(svg)
+
+
+# ---------- Animated headings ----------
+
+HEADINGS = {
+    "intro": "Introduction",
+    "upto": "What I'm up to",
+    "connect": "Let's connect",
+    "tools": "Tools & Technologies 🛠️",
+    "build": "Why I Build in Public",
+}
+
+LOOP = True  # True: replays every 7s. False: plays once and stays.
+
+if LOOP:
+    kf = ("@keyframes pop{0%{transform:scale(.4);opacity:0}"
+          "29%{transform:scale(1);opacity:1}85%{transform:scale(1);opacity:1}"
+          "100%{transform:scale(1);opacity:0}}")
+    anim = "pop 7s ease-in-out infinite"
+else:
+    kf = "@keyframes pop{0%{transform:scale(.4);opacity:0}100%{transform:scale(1);opacity:1}}"
+    anim = "pop 2s ease-out forwards"
+
+for name, text in HEADINGS.items():
+    heading_svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="600" height="56" viewBox="0 0 600 56">
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#8b5cf6"/>
+    <stop offset="1" stop-color="#06b6d4"/>
+  </linearGradient>
+  <style>
+    {kf}
+    .t{{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:30px;font-weight:700;
+       fill:url(#g);transform-box:fill-box;transform-origin:left center;animation:{anim}}}
+  </style>
+</defs>
+<text class="t" x="4" y="40">{html.escape(text)}</text>
+</svg>"""
+    with open(f"assets/heading-{name}.svg", "w", encoding="utf-8") as f:
+        f.write(heading_svg)
