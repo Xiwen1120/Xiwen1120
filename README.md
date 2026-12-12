@@ -51,4 +51,4 @@ Doing the chatbot for the fresh graduation people to finding there job through t
 <img src="assets/heading-build.svg" alt="Why I Build in Public" />
 <img src="assets/stats.svg" width="100%" alt="GitHub stats" />
 
-<img src="assets/stats.svg" width="100%" alt="GitHub stats" />
+
