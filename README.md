@@ -1,5 +1,13 @@
-## Hi there 👋
+## Hi there 👋 I am Thor Xiwen
 
+### Introduction
+I'm a Final Year Software Engineering student at **De Montfort University (DMU)** in UK. I enjoy building practical software and learning by doing projects, such as mobile application, data analysis and back end system.
+
+- 🔭 I'm currently focus on software development and music piano performance
+- 🌱 I'm currently learning more about software testing and concurrent programming
+- 💼 I've currently learning on design uiux, backend function, debuging
+- 📫 How to reach me: 
+- ⚡ Fun fact: add something personal here
 <!--
 **Xiwen1120/Xiwen1120** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
