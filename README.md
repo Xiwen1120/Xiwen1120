@@ -54,6 +54,9 @@ Doing the chatbot for the fresh graduation people to finding there job through t
 ![Logic Pro](https://img.shields.io/badge/Logic_Pro-000000?style=for-the-badge&logo=apple&logoColor=white)
 
 <img src="assets/heading-build.svg" alt="Why I Build in Public" />
+
+<img src="assets/languages.svg" width="100%" alt="Most used languages" />
+
 <img src="assets/stats.svg" width="100%" alt="GitHub stats" />
 
 
