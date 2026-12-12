@@ -32,4 +32,5 @@ Outside of code, I play piano and harp (hand a diploma performance level), serve
 #### Music
 ![Logic Pro](https://img.shields.io/badge/Logic_Pro-000000?style=for-the-badge&logo=apple&logoColor=white)
 
+### Why I Build in Public
 <img src="assets/stats.svg" width="100%" alt="GitHub stats" />
