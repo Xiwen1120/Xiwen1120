@@ -3,7 +3,7 @@
 <img src="assets/heading-intro.svg" alt="Introduction" />
 
 I'm a Final Year Software Engineering student at **De Montfort University (DMU)** in UK. I like turning ideas into working software, whether that's a desktop simulation, a web tool, or a mobile app. I've also done an internship recently which gave me a taste of working on real-world projects.
-Outside of code, I play piano and harp (hand a diploma performance level), serve as **Music Club Secretary** at APU, and I'm a member of the **APU Blockchain Club**. I'm comfortable communicating in both English and Chinese.
+Outside of code, I play piano and harp (hand a diploma performance level), serve as **Music Club Secretary** at APU, and I'm a member of the **APU Blockchain Club**. I'm comfortable communicating in both English and Chinese. I am a fast learner and hope to collab and communicate the skill with others although is technology, software, design or music
 
 <img src="assets/heading-upto.svg" alt="What I'm up to" />
 
