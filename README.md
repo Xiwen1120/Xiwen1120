@@ -12,7 +12,7 @@ Outside of code, I play piano and harp (hand a diploma performance level), serve
 - ⚡ Small hobby: A software developer that frequently as a volunteer in orchestra piano performance with holding dipLCM and LLCM performances diploma. Like to teach and communication with friends which are interested on technology and music.
 
 ### Let's connect
-- 📫 Reach me at: *[your email or LinkedIn](https://www.linkedin.com/in/xiwen-thor-/)*
+- 📫 Reach me at: *(https://www.linkedin.com/in/xiwen-thor-/)*
 - 💬 Ask me about: software engineering, piano, orchestra or student life at APU
 - ⚡ Fun fact: *I play piano, and I code better with music on.*
 
@@ -21,24 +21,14 @@ Outside of code, I play piano and harp (hand a diploma performance level), serve
 <img src="https://skillicons.dev/icons?i=py,java,cpp,php,js,html,kotlin,mysql&perline=8" alt="Languages" />
 
 #### Frameworks
-<img src="https://skillicons.dev/icons?i=nodejs,flask&perline=8" alt="Frameworks" />
+<img src="https://skillicons.dev/icons?i=nodejs,figma&perline=8" alt="Frameworks" />
 
 #### Editor (IDE)
-<img src="https://skillicons.dev/icons?i=vscode,androidstudio,netbeans&perline=8" alt="Editors" />
+<img src="https://skillicons.dev/icons?i=vscode,androidstudio,netbeans,antigravity&perline=8" alt="Editors" />
 
 #### Tools
 <img src="https://skillicons.dev/icons?i=git,github&perline=8" alt="Tools" />
 
-**Frameworks & Libraries**
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat&logo=jetpackcompose&logoColor=white)
-**Tools**
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat&logo=androidstudio&logoColor=white)
-![NetBeans](https://img.shields.io/badge/NetBeans-1B6AC6?style=flat&logo=apachenetbeanside&logoColor=white)
 
 **Techniques & Concepts**
 `Concurrent Programming` · `Data Structures & Algorithms` · `Software Testing` · `UML Modelling` · `Software Architecture` · `LLM Integration`
