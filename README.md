@@ -11,6 +11,21 @@ Outside of code, I play piano and harp (hand a diploma performance level), serve
 - 🤖 Exploring LLMs, machine learning, blockchain and AI chatbots
 - ⚡ Small hobby: A software developer that frequently as a volunteer in orchestra piano performance with holding dipLCM and LLCM performances diploma. Like to teach and communication with friends which are interested on technology and music.
 
+<img src="assets/heading-projects.svg" alt="Projects" />
+
+#### Priline Social Media (Capstone Project)
+**Problem:** A social media webpage that easy customers to use. The combination of wechat, line and instagram function. 
+**What I built:** Voice call, Video call, post the picture, comment picture, like picture, send message to each others etc...
+**Tech:** HTML, CSS, Type script, Java script
+**My role:** Project manager, Tester 
+[View repo](https://github.com/Xiwen1120/PriLineSocialMedia))
+
+#### Job Tracker Finding (AIC APU)
+Doing the chatbot for the fresh graduation people to finding there job through the chatbot.
+**Tech:** Invoive in data joining, Upload the cv and scanning the key point and show the percentage applying the jobs through jobstreet, ricebowl and etc...
+**My role:** Software debug
+[View repo](https://github.com/Xiwen1120/TrackerJobFinding)
+
 <img src="assets/heading-connect.svg" alt="Let's connect" />
 - 📫 Reach me at: *(https://www.linkedin.com/in/xiwen-thor-/)*
 - 💬 Ask me about: software engineering, piano, orchestra or student life at APU
