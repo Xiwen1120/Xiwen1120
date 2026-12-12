@@ -6,6 +6,7 @@ I'm a Final Year Software Engineering student at **De Montfort University (DMU)*
 Outside of code, I play piano and harp (hand a diploma performance level), serve as **Music Club Secretary** at APU, and I'm a member of the **APU Blockchain Club**. I'm comfortable communicating in both English and Chinese.
 
 <img src="assets/heading-upto.svg" alt="What I'm up to" />
+
 - 🔭 I'm currently focus on software development and music piano performance
 - 🌱 I'm currently learning more about design uiux, backend function, debuging
 - 💼 I've currently working on freelance about teaching computer sciences & mathematics and assignment helper
@@ -15,19 +16,22 @@ Outside of code, I play piano and harp (hand a diploma performance level), serve
 <img src="assets/heading-projects.svg" alt="Projects" />
 
 #### Priline Social Media (Capstone Project)
-**Problem:** A social media webpage that easy customers to use. The combination of wechat, line and instagram function. 
-**What I built:** Voice call, Video call, post the picture, comment picture, like picture, send message to each others etc...
-**Tech:** HTML, CSS, Type script, Java script
-**My role:** Project manager, Tester 
+
+- **Problem:** A social media webpage that easy customers to use. The combination of wechat, line and instagram function. 
+- **What I built:** Voice call, Video call, post the picture, comment picture, like picture, send message to each others etc...
+- **Tech:** HTML, CSS, Type script, Java script
+- **My role:** Project manager, Tester 
 [View repo](https://github.com/Xiwen1120/PriLineSocialMedia))
 
 #### Job Tracker Finding (AIC APU)
+
 Doing the chatbot for the fresh graduation people to finding there job through the chatbot.
-**Tech:** Invoive in data joining, Upload the cv and scanning the key point and show the percentage applying the jobs through jobstreet, ricebowl and etc...
-**My role:** Software debug
+- **Tech:** Invoive in data joining, Upload the cv and scanning the key point and show the percentage applying the jobs through jobstreet, ricebowl and etc...
+- **My role:** Software debug
 [View repo](https://github.com/Xiwen1120/TrackerJobFinding)
 
 <img src="assets/heading-connect.svg" alt="Let's connect" />
+
 - 📫 Reach me at: *(https://www.linkedin.com/in/xiwen-thor-/)*
 - 💬 Ask me about: software engineering, piano, orchestra or student life at APU
 - ⚡ Fun fact: *I play piano, and I code better with music on.*
