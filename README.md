@@ -32,8 +32,16 @@ Outside of code, I play piano and harp (hand a diploma performance level), serve
 #### Music
 ![Logic Pro](https://img.shields.io/badge/Logic_Pro-000000?style=for-the-badge&logo=apple&logoColor=white)
 
+<!--STATS_START-->
+<table>
+  <tr>
+    <td width="33%"><h3>Focus</h3><code>Java</code> · <code>C++</code> · <code>Python</code> · <code>PHP</code> · <code>Kotlin</code></td>
+    <td width="33%"><h3>Proof</h3>0 public repositories · 0 stars</td>
+    <td width="33%"><h3>Contribution</h3>0 contributions · 0 active days</td>
+  </tr>
+</table>
+<!--STATS_END-->
 
-**Techniques & Concepts**
 `Concurrent Programming` · `Data Structures & Algorithms` · `Software Testing` · `UML Modelling` · `Software Architecture` · `LLM Integration`
 <!--
 **Xiwen1120/Xiwen1120** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
