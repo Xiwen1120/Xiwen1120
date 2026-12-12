@@ -30,7 +30,7 @@ Outside of code, I play piano and harp (hand a diploma performance level), serve
 <img src="https://skillicons.dev/icons?i=git,github&perline=8" alt="Tools" />
 
 #### Music
-<img src="logicpro.png" width="48" height="48" alt="Logic Pro" />
+![Logic Pro](https://img.shields.io/badge/Logic_Pro-000000?style=for-the-badge&logo=apple&logoColor=white)
 
 
 **Techniques & Concepts**
