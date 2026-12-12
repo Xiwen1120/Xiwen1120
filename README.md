@@ -32,12 +32,4 @@ Outside of code, I play piano and harp (hand a diploma performance level), serve
 #### Music
 ![Logic Pro](https://img.shields.io/badge/Logic_Pro-000000?style=for-the-badge&logo=apple&logoColor=white)
 
-<!--STATS_START-->
-<table>
-  <tr>
-    <td width="33%"><h3>Focus</h3><code>Java</code> · <code>C++</code> · <code>Python</code> · <code>PHP</code> · <code>Kotlin</code></td>
-    <td width="33%"><h3>Proof</h3>7 public repositories · 0 stars</td>
-    <td width="33%"><h3>Contribution</h3>78 contributions · 18 active days</td>
-  </tr>
-</table>
-<!--STATS_END-->
+<img src="assets/stats.svg" width="100%" alt="GitHub stats" />
