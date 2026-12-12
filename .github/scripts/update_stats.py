@@ -118,6 +118,7 @@ with open("assets/stats.svg", "w", encoding="utf-8") as f:
 HEADINGS = {
     "intro": "Introduction",
     "upto": "What I'm up to",
+    "projects": "Projects 🚀",
     "connect": "Let's connect",
     "tools": "Tools & Technologies 🛠️",
     "build": "Why I Build in Public",
