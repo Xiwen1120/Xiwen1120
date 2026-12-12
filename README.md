@@ -15,6 +15,27 @@ Outside of code, I play piano and harp (hand a diploma performance level), serve
 - 📫 Reach me at: *[your email or LinkedIn](https://www.linkedin.com/in/xiwen-thor-/)*
 - 💬 Ask me about: software engineering, piano, orchestra or student life at APU
 - ⚡ Fun fact: *I play piano, and I code better with music on.*
+
+### Why I build in public
+
+<table>
+  <tr>
+    <td width="33%">
+      <h3>Focus</h3>
+      <code>Java</code> · <code>C++</code> · <code>Python</code> · <code>PHP</code> · <code>Kotlin</code> · <code>HTML</code> · <code>SQL</code> · <code>R</code>
+    </td>
+    <td width="33%">
+      <h3>Proof</h3>
+      X public repositories · Y stars
+    </td>
+    <td width="33%">
+      <h3>Contribution</h3>
+      X contributions · Y active days
+    </td>
+  </tr>
+</table>
+
+Year 2 Asia Pacific University Software Engineering
 <!--
 **Xiwen1120/Xiwen1120** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
