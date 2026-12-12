@@ -27,7 +27,10 @@ Outside of code, I play piano and harp (hand a diploma performance level), serve
 <img src="https://skillicons.dev/icons?i=vscode,androidstudio,netbeans,antigravity&perline=8" alt="Editors" />
 
 #### Tools
-<img src="https://skillicons.dev/icons?i=git,github,prologic&perline=8" alt="Tools" />
+<img src="https://skillicons.dev/icons?i=git,github&perline=8" alt="Tools" />
+
+#### Music
+![Logic Pro](https://img.shields.io/badge/Logic_Pro-000000?style=for-the-badge&logo=apple&logoColor=white)
 
 
 **Techniques & Concepts**
