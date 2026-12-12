@@ -16,23 +16,23 @@ Outside of code, I play piano and harp (hand a diploma performance level), serve
 - 💬 Ask me about: software engineering, piano, orchestra or student life at APU
 - ⚡ Fun fact: *I play piano, and I code better with music on.*
 
-### Tools & Technologies
+### Tools & Technologies 🛠️
+#### Languages
+<img src="https://skillicons.dev/icons?i=py,java,cpp,php,js,html,kotlin,mysql&perline=8" alt="Languages" />
 
-**Languages**
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+#### Frameworks
+<img src="https://skillicons.dev/icons?i=nodejs,flask&perline=8" alt="Frameworks" />
+
+#### Editor (IDE)
+<img src="https://skillicons.dev/icons?i=vscode,androidstudio,netbeans&perline=8" alt="Editors" />
+
+#### Tools
+<img src="https://skillicons.dev/icons?i=git,github&perline=8" alt="Tools" />
 
 **Frameworks & Libraries**
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat&logo=jetpackcompose&logoColor=white)
-
 **Tools**
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
