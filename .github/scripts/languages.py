@@ -58,7 +58,7 @@ def ypx(v):
 
 
 def violin(shares, cx, half_max):
-    grid = [i * 2 for i in range(51)]  # 0..100
+    grid = [g for g in range(0, 101, 2) if min(shares) - 14 <= g <= max(shares) + 14]
     dens = [sum(math.exp(-0.5 * ((g - v) / BW) ** 2) for v in shares) for g in grid]
     m = max(dens) or 1
     right = [(cx + half_max * d / m, ypx(g)) for g, d in zip(grid, dens)]
