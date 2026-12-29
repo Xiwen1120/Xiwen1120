@@ -118,13 +118,13 @@ with open("assets/stats.svg", "w", encoding="utf-8") as f:
 HEADINGS = {
     "intro": "Introduction",
     "upto": "What I'm up to",
-    "projects": "Projects 🚀",
+    "projects": "Projects",
     "connect": "Let's connect",
-    "tools": "Tools & Technologies 🛠️",
+    "tools": "Tools & Technologies",
     "build": "Why I Build in Public",
 }
 
-LOOP = True  # True: replays every 7s. False: plays once and stays.
+LOOP = False  # True: replays every 7s. False: plays once and stays.
 
 if LOOP:
     kf = ("@keyframes pop{0%{transform:scale(.4);opacity:0}"
