@@ -50,7 +50,7 @@ PLOT_TOP, PLOT_BOTTOM = 105, 275
 PLOT_H = PLOT_BOTTOM - PLOT_TOP
 n = max(len(top), 1)
 slot = (W - LEFT - RIGHT) / n
-BW = 8  # smoothing of the violin shape (percentage points)
+BW = 7  # smoothing of the violin shape (percentage points)
 
 
 def ypx(v):
@@ -58,7 +58,7 @@ def ypx(v):
 
 
 def violin(shares, cx, half_max):
-    grid = [g for g in range(0, 101, 2) if min(shares) - 14 <= g <= max(shares) + 14]
+    grid = [i * 2 for i in range(51)]  # 0..100
     dens = [sum(math.exp(-0.5 * ((g - v) / BW) ** 2) for v in shares) for g in grid]
     m = max(dens) or 1
     right = [(cx + half_max * d / m, ypx(g)) for g, d in zip(grid, dens)]
