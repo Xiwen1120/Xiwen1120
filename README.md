@@ -1,4 +1,4 @@
-## Hi there 👋 I am Thor Xiwen AKA Xenia 
+## Hi, I am Thor Xiwen AKA Xenia 
 
 <img src="assets/heading-intro.svg" alt="Introduction" />
 
@@ -34,7 +34,7 @@ Doing the chatbot for the fresh graduation people to finding there job through t
 
 - 📫 Reach me at: *(https://www.linkedin.com/in/xiwen-thor-/)*
 - 💬 Ask me about: software engineering, piano, orchestra or student life at APU
-- ⚡ Fun fact: *I play piano, and I code better with music on.*
+- ⚡ Fun fact: *I play piano and I code better with music on.*
 
 <img src="assets/heading-tools.svg" alt="Tools & Technologies" />
 
