@@ -2,8 +2,8 @@ import json, math, os, html, urllib.request
 
 USER = "Xiwen1120"
 TOKEN = os.environ["GH_TOKEN"]
-TOP_N = 6          # how many languages to show
-LOOP = True        # True: replays every 7s. False: plays once.
+TOP_N = 10          # how many languages to show
+LOOP = False        # True: replays every 7s. False: plays once.
 
 QUERY = """
 query($login: String!) {
