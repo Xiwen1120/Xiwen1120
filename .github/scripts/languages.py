@@ -50,7 +50,7 @@ PLOT_TOP, PLOT_BOTTOM = 105, 275
 PLOT_H = PLOT_BOTTOM - PLOT_TOP
 n = max(len(top), 1)
 slot = (W - LEFT - RIGHT) / n
-BW = 7  # smoothing of the violin shape (percentage points)
+BW = 8  # smoothing of the violin shape (percentage points)
 
 
 def ypx(v):
@@ -84,7 +84,6 @@ style = (
     + ".axis{font-size:11px;fill-opacity:.5}"
     + ".name{font-size:14px;font-weight:600}"
     + ".meta{font-size:12px;fill-opacity:.6}"
-    + ".v{transform-box:fill-box;transform-origin:center;animation:" + anim + "}"
 )
 
 parts = []
